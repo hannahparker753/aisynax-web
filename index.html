@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RGB Lighting Studio & Effect Library | Aisynax</title><meta name="description" content="Create coordinated RGB lighting for your PC, keyboard and desk. Preview effects, export colors and estimate LED power in your browser.">
+<link rel="canonical" href="https://aisynax.com/"><link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="./_assets/styles.css"><script defer src="./_assets/app.js"></script>
+<script defer src="./_assets/crypto-pay.js"></script>
+</head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar"><a href="index.html"><img width="144" height="39" src="./_assets/brand-logo.svg" alt="Aisynax home"></a>
+<nav id="links"><a href="index.html#studio">Lighting studio</a><a href="explore.html">Effect library</a><a href="index.html#power">Power calculator</a><a href="about.html">About</a></nav>
+<a class="btn" href="index.html#studio">Open studio <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a><button id="menu" aria-label="Toggle navigation" aria-expanded="false" aria-controls="links">☰</button></div></header>
+<main id="main">
+<div class="intro"><div class="wrap">
+<section class="hero"><div class="copy">
+<small>RGB lighting studio</small><h1>Your setup.<br><em>In full color.</em></h1>
+<p>Design and preview RGB lighting for your entire setup in one free browser tool.</p>
+<div class="actions"><a class="btn" href="index.html#studio">Open studio <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a><a href="explore.html" class="btn outline">Browse effects</a></div>
+<div class="note">No installation required</div></div>
+<div class="rig"><div id="photo" role="img" aria-label="RGB gaming PC with illuminated keyboard and mouse"></div>
+<div class="picker"><span id="current" aria-live="polite"></span><div id="swatches"></div></div></div></section>
+<div class="devices"><span><img src="./_assets/0.svg" alt="">Keyboards</span><span><img src="./_assets/1.svg" alt="">Mice</span><span><img src="./_assets/2.svg" alt="">Case fans</span><span><img src="./_assets/3.svg" alt="">Memory</span><span><img src="./_assets/4.svg" alt="">LED strips</span><span><img src="./_assets/5.svg" alt="">Headsets</span></div>
+<a class="down" href="#studio" aria-label="Scroll to lighting studio">⌄</a></div></div>
+<section id="studio" class="tint"><div class="wrap"><h2>Lighting <em>studio</em></h2>
+<div class="grid"><div><h3>Build your own effect</h3><p>Choose a motion pattern and tune the light across a virtual keyboard. Try a slow wave for a late session or a steady glow for focused work.</p>
+<div role="tablist" aria-label="Lighting pattern"><button role="tab" aria-controls="board" id="tab0">Wave</button><button role="tab" aria-controls="board" id="tab1">Pulse</button><button role="tab" aria-controls="board" id="tab2">Static</button></div>
+<label>Palette<select id="palette"></select></label>
+<label>Brightness <output id="level"></output><input type="range" min="5" max="100" value="90" id="light"></label>
+<label>Cycle length <output id="duration"></output><input type="range" min="1" max="12" value="5" id="period"></label></div>
+<div id="board" role="tabpanel"><div class="line"><strong id="pattern"></strong><button id="pause">Pause</button></div>
+<svg viewBox="0 0 660 235" id="keyboard" role="img" aria-label="Simulated keyboard lighting"></svg>
+<div id="colors"></div><button class="btn" id="export">Export profile ↓</button></div></div></div></section>
+<section class="wrap block" id="power"><div class="grid"><div><small>Power calculator</small><h2>Plan your LED strip</h2><p>Estimate the power draw of a 5 V addressable strip. Set the LED count and brightness to compare configurations before you build.</p><p>Assumes 60 mA per LED at full white with linear dimming. Actual consumption varies by chip and color. Check the strip’s specifications for rated limits.</p></div>
+<div class="panel"><div class="line">Estimated LED load <output id="amps"></output></div><strong id="watts" aria-live="polite"></strong>
+<label>LED count <output id="number"></output><input id="leds" type="range" min="1" max="300" value="60"></label>
+<label>Brightness <output id="percent"></output><input id="bright" type="range" min="1" max="100" value="75"></label></div></div></section>
+<section class="tint"><div class="wrap"><h2>Effect library</h2><div class="search"><label for="query">Search effects</label><input id="query" type="search" placeholder="Try blue, wave or sunset…"><output id="count" aria-live="polite"></output></div><div id="results"></div></div></section>
+<section class="wrap block prose" id="faq"><h2>Common questions</h2><details><summary>Does Aisynax control my hardware?</summary><p>The studio simulates lighting in your browser. To use a design on your desk, open your device software and enter the exported hex colors in order. Choose the closest available animation and adjust its speed by eye.</p></details><details><summary>How do I match devices from different brands?</summary><p>Start with the same three colors. On devices with a single lighting zone, use the middle color. If a white keycap looks brighter than a tinted fan blade, reduce the keyboard brightness first.</p></details><details><summary>What does an exported profile contain?</summary><p>A small JSON file records the palette name, three hex codes, motion style, cycle length and brightness. It serves as a reference sheet. Vendor apps may require their own file format.</p></details><details><summary>Can I use the studio for free?</summary><p>Yes. All ten palettes, motion controls and the power calculator work without an account. Download a profile before closing the page to keep your settings.</p></details></section></main>
+<footer><div class="wrap feet"><div><a href="index.html"><img width="144" height="39" src="./_assets/brand-logo.svg" alt="Aisynax home"></a><p>RGB tools for custom setups.</p></div>
+<div><strong>Tools</strong><a href="index.html#studio">Lighting studio</a><a href="index.html#power">Power calculator</a></div>
+<div><strong>Resources</strong><a href="explore.html">Effect library</a><a href="index.html#faq">Common questions</a></div>
+<div><strong>Aisynax</strong><a href="about.html">About us</a><a href="privacy.html">Privacy</a></div></div>
+<div class="wrap end">© 2027 Aisynax <a href="#main">Back to top ↑</a></div></footer></body></html>
